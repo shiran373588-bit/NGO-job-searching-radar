@@ -1,0 +1,6 @@
+[
+{"name":"UNjobs Vienna","url":"https://unjobs.org/duty_stations/vie/","pattern":"/vacancies/"},
+{"name":"UNIDO","url":"https://careers.unido.org/go/Internship-Programe/8954055/","pattern":"/job/","require_vienna":true},
+{"name":"CTBTO","url":"https://jobs.ctbto.org/","pattern":"/job/","require_vienna":true},
+{"name":"IIASA","url":"https://iiasa.ac.at/employment/job-openings","pattern":"job|vacanc|career","require_vienna":false}
+]
